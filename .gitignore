@@ -1,11 +1,6 @@
-# 虚拟环境
 venv_detect/
-venv/
-.env/
-
-# Python 缓存
 __pycache__/
-*.pyc
-
-# IDE 配置
 .idea/
+pyvenv.cfg
+*.pyc
+.ipynb_checkpoints/
