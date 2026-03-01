@@ -1,0 +1,79 @@
+1. General Information
+Rk: Rank (排名)
+每个球员在表格中的行号，通常表示序号。
+
+Pk: Pick (选秀顺位)
+球员在该轮中的选秀顺位。
+
+Tm: Team (球队)
+球员被选中的 NBA 球队缩写。
+
+Player: 球员的姓名。
+
+College: 大学/国际队伍
+球员在选秀前所代表的大学或国际队伍。
+
+Yrs: Years (赛季年数)
+球员在 NBA 参与的赛季年数。
+
+2. Totals (总计数据)
+G: Games (比赛场次)
+球员参加的比赛总场次。
+
+MP: Minutes Played (总上场时间)
+球员上场的总分钟数。
+
+PTS: Points (总得分)
+球员累计得分。
+
+TRB: Total Rebounds (总篮板)
+球员累计抢到的篮板数，包括进攻和防守篮板。
+
+AST: Assists (总助攻)
+球员累计助攻次数。
+
+3. Shooting (投篮数据)
+FG%: Field Goal Percentage (投篮命中率)
+投篮命中的比例，公式为：
+𝐹
+𝐺
+%
+=
+投篮命中数
+投篮出手数
+×
+100
+%
+FG%= 
+投篮出手数
+投篮命中数
+​
+ ×100%
+
+3P%: Three-Point Percentage (三分球命中率)
+三分球的命中率。
+
+FT%: Free Throw Percentage (罚球命中率)
+罚球命中率。
+
+4. Per Game (场均数据)
+MP: 平均每场的上场时间（分钟）。
+
+PTS: 平均每场的得分。
+
+TRB: 平均每场的篮板。
+
+AST: 平均每场的助攻。
+
+5. Advanced (高级数据)
+WS: Win Shares (胜利贡献值)
+球员对球队胜利的整体贡献值。
+
+WS/48: Win Shares per 48 Minutes (每 48 分钟胜利贡献值)
+球员每 48 分钟内对球队胜利的贡献值，用于衡量效率。
+
+BPM: Box Plus/Minus (场上正负值)
+根据球员在场上表现计算的每 100 个回合对球队得分的净贡献。
+
+VORP: Value Over Replacement Player (替补球员价值)
+球员相对于替补球员的整体贡献值，衡量球员的不可替代性。
